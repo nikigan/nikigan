@@ -8,7 +8,6 @@ At [Polotno](https://polotno.com) I lead development of [Polotno Studio](https:/
 
 - [Polotno App](https://github.com/polotno-project/polotno-studio-app): a desktop design editor for macOS, Windows and Linux, with an MCP server so Claude Code and Codex can edit designs
 - [n8n node for Polotno Studio](https://github.com/polotno-project/n8n-nodes-polotno-studio): renders designs from n8n workflows
-- [Artelo demo](https://github.com/polotno-project/artelo-demo): takes a design from the editor to a real print order
 
 ### My own projects
 
